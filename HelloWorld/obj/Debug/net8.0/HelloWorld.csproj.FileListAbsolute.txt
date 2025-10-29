@@ -1,0 +1,14 @@
+/home/ach/Desktop/cs/learn.NET/HelloWorld/bin/Debug/net8.0/HelloWorld
+/home/ach/Desktop/cs/learn.NET/HelloWorld/bin/Debug/net8.0/HelloWorld.deps.json
+/home/ach/Desktop/cs/learn.NET/HelloWorld/bin/Debug/net8.0/HelloWorld.runtimeconfig.json
+/home/ach/Desktop/cs/learn.NET/HelloWorld/bin/Debug/net8.0/HelloWorld.dll
+/home/ach/Desktop/cs/learn.NET/HelloWorld/bin/Debug/net8.0/HelloWorld.pdb
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfoInputs.cache
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfo.cs
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.csproj.CoreCompileInputs.cache
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.dll
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/refint/HelloWorld.dll
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.pdb
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/HelloWorld.genruntimeconfig.cache
+/home/ach/Desktop/cs/learn.NET/HelloWorld/obj/Debug/net8.0/ref/HelloWorld.dll
